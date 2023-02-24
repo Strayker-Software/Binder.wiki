@@ -12,5 +12,5 @@
 ### 4. Binder.UnitTests:
 - contains all unit test which we will implement 
 
-### 5. ### Binder.IntegrationTests:
+### 5. Binder.IntegrationTests:
 - contains all integration test which we will implement 
