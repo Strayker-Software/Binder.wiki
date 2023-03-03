@@ -8,5 +8,5 @@
 	- [Pull Requests & Code Reviews](https://github.com/Strayker-Software/Binder/wiki/Pull-Requests-and-Code-Rviews)
 - Project Structure
 	- [Parts of Solution](https://github.com/Strayker-Software/Binder/wiki/Parts-of-Solution)
-	- [Web Frontend](https://github.com/Strayker-Software/Binder/wiki/Web-Frontend.md)
-	- [Web Backend](https://github.com/Strayker-Software/Binder/wiki/Web-Backend.md)
+	- [Web Frontend](https://github.com/Strayker-Software/Binder/wiki/Web-Frontend)
+	- [Web Backend](https://github.com/Strayker-Software/Binder/wiki/Web-Backend)
