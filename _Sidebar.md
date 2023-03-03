@@ -5,7 +5,7 @@
 - Workflow
 	- [Project Methodology](https://github.com/Strayker-Software/Binder/wiki/Methodology)
 	- [Branching and Commits](https://github.com/Strayker-Software/Binder/wiki/Branching-and-Commits)
-	- [Pull Requests & Code Reviews](https://github.com/Strayker-Software/Binder/wiki/Pull-Requests-and-Code-Rviews)
+	- [Pull Requests & Code Reviews](https://github.com/Strayker-Software/Binder/wiki/Pull-Requests-and-Code-Reviews)
 - Project Structure
 	- [Parts of Solution](https://github.com/Strayker-Software/Binder/wiki/Parts-of-Solution)
 	- [Web Frontend](https://github.com/Strayker-Software/Binder/wiki/Web-Frontend)
