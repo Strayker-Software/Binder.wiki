@@ -1,12 +1,12 @@
 # Table of Content
 
 - [Home Page](https://github.com/Strayker-Software/Binder/wiki)
-- [Project Setup](Project Setup.md)
+- [Project Setup](ProjectSetup.md)
 - Workflow
 	- [Project Methodology](workflow/Methodology.md)
-	- [Branching and Commits](workflow/Branching and Commits.md)
-	- [Pull Requests & Code Reviews](workflow/Pull Requests and Code Rviews.md)
+	- [Branching and Commits](workflow/BranchingandCommits.md)
+	- [Pull Requests & Code Reviews](workflow/PullRequestsAndCodeRviews.md)
 - Project Structure
-	- [Parts of Solution](structure/Parts of Solution.md)
-	- [Web Frontend](structure/Web Frontend.md)
-	- [Web Backend](structure/Web Backend.md)
+	- [Parts of Solution](structure/PartsOfSolution.md)
+	- [Web Frontend](structure/WebFrontend.md)
+	- [Web Backend](structure/WebBackend.md)
