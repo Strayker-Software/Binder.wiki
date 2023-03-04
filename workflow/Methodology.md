@@ -16,11 +16,11 @@ Scrumban config for this project:
 Currently there are 7 columns for ticket status:
 
 - "Product Backlog",
-- "Ready for Engineering",
+- "Ready for Development",
 - "Sprint Backlog",
 - "In Progress",
 - "Ready for Testing",
-- "In Test",
+- "Testing",
 - "Done",
 
 When ticket has been created, automation bot adds it to Product Backlog column. After that, project's management sets ticket's data to fulfill [Definition of Ready](#definition-of-ready) and moves ticket to Ready for Engineering.
@@ -52,14 +52,18 @@ For Story tickets:
 - There is User Story in the following pattern:
 
 > As a [insert-user-type-here],
+
 > I would like to [description].
 
 - There is at least one Acceptance Critiria,
 - Acceptance Critiria is described in the following pattern:
 
 > ACC[insert-number-if-more-acc-exists]:
+
 > Given [work-area]
+
 > When [condition]
+
 > Then [description]
 
 ### Definition of Done
