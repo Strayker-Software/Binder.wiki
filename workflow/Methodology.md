@@ -37,6 +37,51 @@ Quick memo about tickets flow in board can also be found in board's ReadMe panel
 
 ### Definition of Ready
 
+General:
+- ticket follows [Ticket Types](#ticket-types)
+- ticket was created with use of issue template,
+- ticket has correct labels assigned,
+- ticket is not on "blocked" status,
+- ticket is possible to finish in single sprint,
+
+For technical tickets:
+- there is sufficient description/screenshot to start work,
+- ticket must describe ONLY one element on frontend/single block of code on backend,
+
+For Story tickets:
+- There is User Story in the following pattern:
+
+> As a [insert-user-type-here],
+> I would like to [description].
+
+- There is at least one Acceptance Critiria,
+- Acceptance Critiria is described in the following pattern:
+
+> ACC[insert-number-if-more-acc-exists]:
+> Given [work-area]
+> When [condition]
+> Then [description]
+
 ### Definition of Done
 
+- Business requirements are all fulfilled,
+- Functional Testing passed (if required by ticket type),
+- Code Quality gate on SonarQube is passed (if required by ticket type),
+- Code Coverage on SonarQube is at least 70% (if required by ticket type),
+- Reviewer approval,
+- Updated documentation (if needed),
+
 ## Tickets Types
+
+### General Types
+
+There are three main types of tickets currently defined in repo: Bug report, Environment Issue, Feature Request.
+
+For more details regarding content of tickets, refer to issue templates folder in repo.
+
+### Work Description Types
+
+Currently there are two types of ticket descriptions in repo: technical ticket and story ticket.
+
+- Technical ticket requests only to create given component/block of code, description is in technical language,
+- Story ticket presents User Story and Acceptance Critiria, describes everything necessary to implement complete feature, but not in technical language-way,
