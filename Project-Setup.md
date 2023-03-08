@@ -8,6 +8,8 @@ git clone https://github.com/Strayker-Software/Binder.git
 
 - Or use other options provided by GitHub, presented below:
 
+![image](https://user-images.githubusercontent.com/45916090/223840779-9754bf28-dcc1-4d99-bbe3-df717e7ae4d3.png)
+
 ## Setup Web Frontend
 
 - Enter `binder-web-frontend` folder,
