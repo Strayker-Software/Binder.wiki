@@ -1,5 +1,7 @@
 ## Pull Requests Creation
 
+Naming Convention: Single-sentence description of changes, capitalised first word, no Conventional Commits/Git Flow signatures.
+
 Target `develop` for your feature and hotfix branches PRs, `main` for release branches.
 
 Fill all data of PR's description, based on PR template: Summary - what is happening in this PR, Details - describe changes more briefly.
@@ -32,7 +34,7 @@ This project is following this guidelines:
 - take under consideration computational complexity and general optimisation, prevent adding not used vars, overworking loops etc.
 - watch for coding standards following,
 
-## Handle changes request
+## How to handle PR's Change Requests
 
 After Code Review on PR, there can be comments left by reviewer in GitHub, what must be fixed to merge given PR.
 
