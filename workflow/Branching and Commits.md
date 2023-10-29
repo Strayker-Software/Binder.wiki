@@ -21,6 +21,14 @@ Branches must always be created from `develop`, `main` branch is only used for r
 This repo is working in [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) standard.
 Use correct type, based on changes performed.
 
+This project is using given types:
+
+- feat: A new value,
+- fix: A bug fix,
+- refactor: A change, that neither fixes a bug nor adds a value,
+- chore: Perform changes, that are not visible to user,
+- docs: Documentation-only changes,
+
 ### Scopes
 
 Create scopes based on your work area (Web Frontend/Web Backend/Mobile etc.).
@@ -28,10 +36,9 @@ Create scopes based on your work area (Web Frontend/Web Backend/Mobile etc.).
 Here is a list based on work area:
 - Web Frontend - webfrontend,
 - Web Backend - webbackend,
-- Mobile - mobile,
 
 If your commit is general, or type is specifying your work, then no scope is needed.
 
 ## Useful Links
 
-[Text casing comparison](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
+[Text Casing Comparison](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
