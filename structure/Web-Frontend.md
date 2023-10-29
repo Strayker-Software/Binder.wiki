@@ -43,6 +43,4 @@ to build prod environment, not hosting web server,
 npm run gen
 ```
 
-to generate API services to handle backend's endpoints on frontend*
-
-_Note: in case of issue with SSL certificate add this: "SET JAVA_OPTS=-Dio.swagger.parser.util.RemoteUrl.trustAll=true -Dio.swagger.v3.parser.util.RemoteUrl.trustAll=true" to your script in package.json_
+to generate API services to handle backend's endpoints on frontend.
