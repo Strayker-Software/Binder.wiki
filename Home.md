@@ -13,18 +13,23 @@ If you are new to the project, head to [Project Setup](https://github.com/Strayk
 - If you want to add/edit/delete something from this docs without work assignment, consult it first with project management,
 - If you want to add/edit/delete something, based on your work/ticket, check if your account has permissions to do so and perform the changes. This changes will be checked during work's/ticket's review.
 
+### Adding new section
+
+When adding new section to existing file:
+
+- Separate it with empty lines at the beginning and at the end of text block (see this file's source for reference),
+- Use Header tags (hashtag chars) to define heads of the sections,
+
+### Adding new file
+
+When adding new file:
+- Name it precisely,
+- Use sections creation instructions above,
+- Stick to single logical topic per file,
+- If necessary, create new folder and organise hierarchy,
+
 ## Usefull links:
 
 - [Binder Repo](https://github.com/Strayker-Software/Binder)
 - [Binder Board](https://github.com/orgs/Strayker-Software/projects/1)
 - [Discord](https://discord.gg/ytdkCVD)
-
-## Business Context
-
-### What is Binder?
-
-### What is Binder supposed to be used for?
-
-### Main features:
-
-### Not planned features, but under consideration:
