@@ -1,3 +1,5 @@
+<img src="https://github.com/Strayker-Software/Binder/blob/develop/docs/logo/150x150.jpg" alt="binder logo" style="text-align: center;">
+
 # Welcome to Binder Wiki!
 
 Here is the documentation, workflow description and guide for newcomers to Binder Solution project by [Strayker Software](https://straykerostfware.pl).
