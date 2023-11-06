@@ -1,4 +1,6 @@
-<img align="center" src="https://github.com/Strayker-Software/Binder/blob/develop/docs/logo/500x461.jpg" alt="binder logo">
+<p>
+    <img align="center" src="https://github.com/Strayker-Software/Binder/blob/develop/docs/logo/500x461.jpg" alt="binder logo">
+</p>
 
 # Welcome to Binder Wiki!
 
