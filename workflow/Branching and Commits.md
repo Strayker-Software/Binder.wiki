@@ -14,6 +14,8 @@ To create branch based on ticket:
 - GitHub will generate most of branch's name, just rearrange it to follow required naming convention,
 - Click "Create branch",
 
+For Refactor Request create "hotfix" branch.
+
 Branches must always be created from `develop`, `main` branch is only used for releases.
 
 ## Commits
