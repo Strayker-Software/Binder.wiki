@@ -55,12 +55,12 @@ General:
 
 ### Definition of Done
 
+- Control List on linked PR is fulfilled,
 - Business requirements are all fulfilled,
 - Manual Testing passed (if required by ticket type),
 - Code Quality gate on SonarQube is passed (if required by project),
 - Code Coverage on SonarQube is at least 70% (if required by project),
 - Reviewer approval,
-- Updated documentation (if required),
 
 ## Tickets Types
 
