@@ -10,3 +10,4 @@
 	- [Parts of Solution](https://github.com/Strayker-Software/Binder/wiki/Parts-of-Solution)
 	- [Web Frontend](https://github.com/Strayker-Software/Binder/wiki/Web-Frontend)
 	- [Web Backend](https://github.com/Strayker-Software/Binder/wiki/Web-Backend)
+- [Glossary](https://github.com/Strayker-Software/Binder/wiki/Glossary)
