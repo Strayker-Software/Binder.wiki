@@ -2,13 +2,21 @@
 
 Our backend project was created in Clean Architecture/N-Layers structure.
 
-`Binder.Core`, `Binder.Application`, `Binder.Infrastructure` are directly Clean layers, `Binder.API` is presenting Clean's Presentation layer.
+`Binder.Core`, `Binder.Application`, `Binder.Infrastructure` are directly Clean layers, represented as DLLs files after build, `Binder.API` is Clean's Presentation layer, represented as executable file.
 
 Additionally, there is abstract folder called `Tests` with `Binder.UnitTests` and `Binder.IntegrationTests` projects for automated tests.
 
 For current dependencies list, please check out solution's NuGet listing.
 
-We are developing endpoints towards REST API pattern.
+App is presenting REST API endpoints set.
+
+How is data flow organised:
+
+![data-flow-diag](./web-backend-data-flow.png)
+
+How DTOs data mapping is organised:
+
+![dto-mapping-diag](./web-backend-dto-mapping.png)
 
 ## Code & values locations
 
