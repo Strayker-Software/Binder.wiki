@@ -12,11 +12,11 @@ App is presenting REST API endpoints set.
 
 How is data flow organised:
 
-![data-flow-diag](./web-backend-data-flow.png)
+![data-flow-diag](https://github.com/Strayker-Software/Binder/blob/develop/docs/web-backend-data-flow.png)
 
 How DTOs data mapping is organised:
 
-![dto-mapping-diag](./web-backend-dto-mapping.png)
+![dto-mapping-diag](https://github.com/Strayker-Software/Binder/blob/develop/docs/web-backend-dto-mapping.png)
 
 ## Code & values locations
 
