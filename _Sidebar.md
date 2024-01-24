@@ -11,3 +11,4 @@
 	- [Web Frontend](https://github.com/Strayker-Software/Binder/wiki/Web-Frontend)
 	- [Web Backend](https://github.com/Strayker-Software/Binder/wiki/Web-Backend)
 - [Glossary](https://github.com/Strayker-Software/Binder/wiki/Glossary)
+- [Known Issues](https://github.com/Strayker-Software/Binder/wiki/Known-Issues)
