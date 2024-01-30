@@ -35,3 +35,5 @@
 - Project Risks must include unexperienced developers dominance in dev team,
 - Project Risks must include, that this project is being used as workflow creation environment for organisation,
 - Project Risks must include, that this project can't be too complicated in terms of business domain and technology, as this project is intended to be training environment,
+- Application should operate on entities based on GUIDs to better handle large amounts of data,
+- Task completion must work on all tables while switching between each other,
